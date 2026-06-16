@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> My marks </title>
+</head>
+<body>
+    <fieldset>
+
+<legend><b> <h1><span style=" background-color:lightcoral;">Enter your Marks</b></h1></span></legend>
+
+<form action="/action_page.php" oninput="x.value=(parseInt(m1.value)+parseInt(m2.value)+parseInt(m3.value))/3">
+ 
+    <label>Name </label><br>
+    <input type="text" id="name"> <br><br>
+    <label> Your marks</label><br><br>
+    <select name="subject" id="subject">
+        <option value="Maths"> Maths</option>
+        <option value="Science"> Science</option>
+        <option value="English"> English </option>
+        <option value=" S.S"> S.S</option>
+        </select>
+         <input type="number" id="m1"><br>
+        
+         <select name="subject2" id="subject2">
+        <option value="Maths"> Maths</option>
+        <option value="Science"> Science</option>
+        <option value="English"> English </option>
+        <option value=" S.S"> S.S</option>
+        </select>
+         <input type="number" id="m2"><br>
+
+         <select name="subject 3" id="subject3">
+        <option value="Maths"> Maths</option>
+        <option value="Science"> Science</option>
+        <option value="English"> English </option>
+        <option value=" S.S"> S.S</option>
+        </select>
+         <input type="number" id="m3"><br>
+
+      
+
+Average: <output name="x" for="m1 m2 m3 "></output>
+
+
+
+</form>
+
+
+</body>
+</html>
